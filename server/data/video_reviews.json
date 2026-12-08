@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "brand": "Hastamuerte",
+    "category": "Meta & Reels Ads",
+    "title": "Streetwear Launch Funnel",
+    "metricBadge": "$1.92M+ Revenue",
+    "videoUrl": "/uploads/videos/reel-1.mp4",
+    "posterUrl": "/uploads/portfolios/pf-1-1.jpg",
+    "duration": "0:05",
+    "summary": "High-retention Meta Reels creative sequence driving 24,035+ apparel orders across cold and retargeting funnels."
+  },
+  {
+    "id": 2,
+    "brand": "Sweetapolita",
+    "category": "D2C Video Creative",
+    "title": "Product Bundle Hooks",
+    "metricBadge": "+69% Sales Lift",
+    "videoUrl": "/uploads/videos/reel-2.mp4",
+    "posterUrl": "/uploads/portfolios/pf-2-1.jpg",
+    "duration": "0:05",
+    "summary": "Direct-response seasonal assortment video variations built for rapid creative testing on Instagram and Facebook."
+  },
+  {
+    "id": 3,
+    "brand": "British Supplements",
+    "category": "Performance Creative",
+    "title": "UK Wellness Scale Reel",
+    "metricBadge": "Up to 7.66x ROAS",
+    "videoUrl": "/uploads/videos/reel-3.mp4",
+    "posterUrl": "/uploads/portfolios/pf-3-1.jpg",
+    "duration": "0:05",
+    "summary": "Educational trust-led supplement video creatives scaling high-margin repeat orders across the UK market."
+  },
+  {
+    "id": 4,
+    "brand": "Rippl",
+    "category": "TikTok & Paid Social",
+    "title": "Gear Action Showcase",
+    "metricBadge": "47% AOV Increase",
+    "videoUrl": "/uploads/videos/reel-4.mp4",
+    "posterUrl": "/uploads/portfolios/pf-4-1.jpg",
+    "duration": "0:05",
+    "summary": "Fast-paced protective gear product storytelling engineered to boost thumbstop rate and multi-item bundles."
+  },
+  {
+    "id": 5,
+    "brand": "The Moss Way",
+    "category": "AI UGC & Social Ads",
+    "title": "Organic Wellness Story",
+    "metricBadge": "39.38% Retention",
+    "videoUrl": "/uploads/videos/reel-5.mp4",
+    "posterUrl": "/uploads/portfolios/pf-12-1.jpg",
+    "duration": "0:05",
+    "summary": "Problem-agitate-solve wellness video spots paired with segmented post-click lifecycle conversion flows."
+  },
+  {
+    "id": 6,
+    "brand": "Nurse Yard",
+    "category": "Paid Social Scaling",
+    "title": "Healthcare Apparel Ad Reel",
+    "metricBadge": "6.1x Blended ROAS",
+    "videoUrl": "/uploads/videos/reel-6.mp4",
+    "posterUrl": "/uploads/portfolios/pf-13-1.jpg",
+    "duration": "0:05",
+    "summary": "Benefit-driven video creative variations targeting healthcare professionals with high-converting social proof."
+  }
+]

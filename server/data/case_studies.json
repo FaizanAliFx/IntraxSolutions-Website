@@ -1,0 +1,467 @@
+[
+  {
+    "id": 1,
+    "code": "01",
+    "storyLabel": "Success Story 01",
+    "title": "Case Study 01",
+    "badge": "$1.9M+ Total Sales",
+    "storeName": "Hastamuerte",
+    "period": "Jan 1 - Sep 12, 2024",
+    "summary": "Hastamuerte generated $1,928,190.59 in total revenue with 24,035 orders through strategic Facebook & Instagram Ads campaigns from Jan 1 - Sep 12, 2024, achieving a 1.39% conversion rate across 1,096,505 online sessions.",
+    "image": "/uploads/case-studies/cs-1.jpg",
+    "metrics": [
+      {
+        "label": "Total Revenue",
+        "value": "$1,928,190.59"
+      },
+      {
+        "label": "Total Orders",
+        "value": "24,035"
+      },
+      {
+        "label": "Online Sessions",
+        "value": "1,096,505"
+      },
+      {
+        "label": "Avg Order Value",
+        "value": "$70.63"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T11:40:20Z"
+  },
+  {
+    "id": 2,
+    "code": "02",
+    "storyLabel": "Success Story 02",
+    "title": "Case Study 02",
+    "badge": "ROAS 3.58",
+    "storeName": null,
+    "period": "Aug 1 - 31, 2024",
+    "summary": "Generated $85,543.55 in purchase conversion value with $23,919.96 ad spend. Executed 1,159 active ads during Aug 1 - 31, 2024, driving 1,507 purchases through multi-product campaign strategy.",
+    "image": "/uploads/case-studies/cs-2.jpg",
+    "metrics": [
+      {
+        "label": "Purchase Value",
+        "value": "$85,543.55"
+      },
+      {
+        "label": "Ad Spend",
+        "value": "$23,919.96"
+      },
+      {
+        "label": "Purchases",
+        "value": "1,507"
+      },
+      {
+        "label": "ROAS",
+        "value": "3.58x"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:05:09Z"
+  },
+  {
+    "id": 3,
+    "code": "03",
+    "storyLabel": "Success Story 03",
+    "title": "Case Study 03",
+    "badge": "ROAS 4.12",
+    "storeName": null,
+    "period": "Aug 1 - 31, 2024",
+    "summary": "Generated $111,094.31 in purchase conversion value with $26,933.39 ad spend. Managed 1,431 active ads during Aug 1 - 31, 2024, delivering 1,821 purchases through an optimized multi-campaign funnel.",
+    "image": "/uploads/case-studies/cs-3.jpg",
+    "metrics": [
+      {
+        "label": "Purchase Value",
+        "value": "$111,094.31"
+      },
+      {
+        "label": "Ad Spend",
+        "value": "$26,933.39"
+      },
+      {
+        "label": "Purchases",
+        "value": "1,821"
+      },
+      {
+        "label": "ROAS",
+        "value": "4.12x"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:05:24Z"
+  },
+  {
+    "id": 4,
+    "code": "04",
+    "storyLabel": "Success Story 04",
+    "title": "Case Study 04",
+    "badge": "$404K+ Total Sales",
+    "storeName": "Sweetapolita",
+    "period": "Jan 1 - Sep 1, 2024",
+    "summary": "Sweetapolita generated $404,038.45 with 4,418 orders. Achieved a 1.98% conversion rate across 212,392 sessions during Jan 1 - Sep 1, 2024 with an average order value of $87.48.",
+    "image": "/uploads/case-studies/cs-4.jpg",
+    "metrics": [
+      {
+        "label": "Total Revenue",
+        "value": "$404,038.45"
+      },
+      {
+        "label": "Orders",
+        "value": "4,418"
+      },
+      {
+        "label": "Conversion Rate",
+        "value": "1.98%"
+      },
+      {
+        "label": "Avg Order Value",
+        "value": "$87.48"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:05:46Z"
+  },
+  {
+    "id": 5,
+    "code": "05",
+    "storyLabel": "Success Story 05",
+    "title": "Case Study 05",
+    "badge": "$168K+ Total Sales",
+    "storeName": null,
+    "period": "Oct 1 - Dec 28, 2023",
+    "summary": "Delivered $168,327.29 in total sales with 2,827 orders. Reached 164,457 sessions at a 1.23% conversion rate during Q4 2023 with scalable acquisition campaigns.",
+    "image": "/uploads/case-studies/cs-5.jpg",
+    "metrics": [
+      {
+        "label": "Total Revenue",
+        "value": "$168,327.29"
+      },
+      {
+        "label": "Orders",
+        "value": "2,827"
+      },
+      {
+        "label": "Sessions",
+        "value": "164,457"
+      },
+      {
+        "label": "Avg Order Value",
+        "value": "$52.41"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:06:03Z"
+  },
+  {
+    "id": 6,
+    "code": "06",
+    "storyLabel": "Success Story 06",
+    "title": "Case Study 06",
+    "badge": "Ad Creative Strategy",
+    "storeName": "Threat Llama",
+    "period": "Q4 2023",
+    "summary": "Threat Llama launched multi-creative ad campaigns across Facebook & Instagram Stories during Q4 2023 for high-velocity audience engagement and brand recall.",
+    "image": "/uploads/case-studies/cs-6.jpg",
+    "metrics": [
+      {
+        "label": "Store",
+        "value": "Threat Llama"
+      },
+      {
+        "label": "Placement",
+        "value": "FB & IG Stories"
+      },
+      {
+        "label": "Period",
+        "value": "Q4 2023"
+      },
+      {
+        "label": "Focus",
+        "value": "Creative Velocity"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:06:41Z"
+  },
+  {
+    "id": 7,
+    "code": "07",
+    "storyLabel": "Success Story 07",
+    "title": "Case Study 07",
+    "badge": "ROAS 5.82",
+    "storeName": null,
+    "period": "Oct 1 - Dec 31, 2023",
+    "summary": "Generated $64,506.36 with $11,078.82 ad spend. Operated 790 active ads during Q4 2023, driving 834 purchases at a 5.82 ROAS.",
+    "image": "/uploads/case-studies/cs-7.jpg",
+    "metrics": [
+      {
+        "label": "Revenue",
+        "value": "$64,506.36"
+      },
+      {
+        "label": "Ad Spend",
+        "value": "$11,078.82"
+      },
+      {
+        "label": "Purchases",
+        "value": "834"
+      },
+      {
+        "label": "ROAS",
+        "value": "5.82x"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:06:59Z"
+  },
+  {
+    "id": 8,
+    "code": "08",
+    "storyLabel": "Success Story 08",
+    "title": "Case Study 08",
+    "badge": "ROAS 6.49",
+    "storeName": null,
+    "period": "Oct 1 - Dec 31, 2023",
+    "summary": "Achieved $136,857.74 in revenue with $21,096.24 investment. Managed 71 campaigns during Q4 2023, securing 1,772 purchases at a 6.49 ROAS.",
+    "image": "/uploads/case-studies/cs-8.jpg",
+    "metrics": [
+      {
+        "label": "Revenue",
+        "value": "$136,857.74"
+      },
+      {
+        "label": "Ad Spend",
+        "value": "$21,096.24"
+      },
+      {
+        "label": "Purchases",
+        "value": "1,772"
+      },
+      {
+        "label": "ROAS",
+        "value": "6.49x"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:07:23Z"
+  },
+  {
+    "id": 9,
+    "code": "09",
+    "storyLabel": "Success Story 09",
+    "title": "Case Study 09",
+    "badge": "ROAS 6.44",
+    "storeName": null,
+    "period": "Jan 1 - Jul 31, 2023",
+    "summary": "Delivered £2,204,453.63 with £342,464.40 ad spend. Reached 47,660,522 people during Jan 1 - Jul 31, 2023, generating 43,851 purchases at 6.44 ROAS.",
+    "image": "/uploads/case-studies/cs-9.jpg",
+    "metrics": [
+      {
+        "label": "Revenue",
+        "value": "£2,204,453.63"
+      },
+      {
+        "label": "Ad Spend",
+        "value": "£342,464.40"
+      },
+      {
+        "label": "Purchases",
+        "value": "43,851"
+      },
+      {
+        "label": "ROAS",
+        "value": "6.44x"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:07:38Z"
+  },
+  {
+    "id": 10,
+    "code": "10",
+    "storyLabel": "Success Story 10",
+    "title": "Case Study 10",
+    "badge": "ROAS 7.66",
+    "storeName": null,
+    "period": "Aug 1 - Dec 31, 2023",
+    "summary": "Generated £6,276,202.80 with £819,357.83 investment. Achieved 110,946,137 reach during Aug 1 - Dec 31, 2023, securing 122,065 purchases at 7.66 ROAS.",
+    "image": "/uploads/case-studies/cs-10.jpg",
+    "metrics": [
+      {
+        "label": "Revenue",
+        "value": "£6,276,202.80"
+      },
+      {
+        "label": "Ad Spend",
+        "value": "£819,357.83"
+      },
+      {
+        "label": "Purchases",
+        "value": "122,065"
+      },
+      {
+        "label": "ROAS",
+        "value": "7.66x"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:07:55Z"
+  },
+  {
+    "id": 11,
+    "code": "11",
+    "storyLabel": "Success Story 11",
+    "title": "Case Study 11",
+    "badge": "ROAS 3.43",
+    "storeName": null,
+    "period": "May 1 - Aug 10, 2024",
+    "summary": "Achieved £3,074,102.72 in revenue with £895,959.60 ad spend. Reached 113,137,796 users during May 1 - Aug 10, 2024, driving 71,478 purchases at 3.43 ROAS.",
+    "image": "/uploads/case-studies/cs-11.jpg",
+    "metrics": [
+      {
+        "label": "Revenue",
+        "value": "£3,074,102.72"
+      },
+      {
+        "label": "Ad Spend",
+        "value": "£895,959.60"
+      },
+      {
+        "label": "Purchases",
+        "value": "71,478"
+      },
+      {
+        "label": "ROAS",
+        "value": "3.43x"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:08:19Z"
+  },
+  {
+    "id": 12,
+    "code": "12",
+    "storyLabel": "Success Story 12",
+    "title": "Case Study 12",
+    "badge": "$410K+ Total Sales",
+    "storeName": "Backgammon Galaxy",
+    "period": "Sep 1, 2023 - Apr 30, 2024",
+    "summary": "Backgammon Galaxy generated $410,825.91 with 2,537 orders. Achieved a 1.45% conversion rate across 157,055 sessions with a $159.55 average order value.",
+    "image": "/uploads/case-studies/cs-12.jpg",
+    "metrics": [
+      {
+        "label": "Revenue",
+        "value": "$410,825.91"
+      },
+      {
+        "label": "Orders",
+        "value": "2,537"
+      },
+      {
+        "label": "Sessions",
+        "value": "157,055"
+      },
+      {
+        "label": "Avg Order Value",
+        "value": "$159.55"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:08:34Z"
+  },
+  {
+    "id": 13,
+    "code": "13",
+    "storyLabel": "Success Story 13",
+    "title": "Case Study 13",
+    "badge": "$277K+ Total Sales",
+    "storeName": "Backgammon Galaxy",
+    "period": "Jan 1 - Aug 9, 2024",
+    "summary": "Backgammon Galaxy delivered $277,286.66 with 1,733 orders across 134,914 sessions at a 1.13% conversion rate and $158.12 average order value.",
+    "image": "/uploads/case-studies/cs-13.jpg",
+    "metrics": [
+      {
+        "label": "Revenue",
+        "value": "$277,286.66"
+      },
+      {
+        "label": "Orders",
+        "value": "1,733"
+      },
+      {
+        "label": "Sessions",
+        "value": "134,914"
+      },
+      {
+        "label": "Avg Order Value",
+        "value": "$158.12"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:08:52Z"
+  },
+  {
+    "id": 14,
+    "code": "14",
+    "storyLabel": "Success Story 14",
+    "title": "Case Study 14",
+    "badge": "Email Campaigns",
+    "storeName": "The Moss Way",
+    "period": "Jun - Jul 2024",
+    "summary": "The Moss Way executed 15+ retention email campaigns generating £15,000+ in incremental revenue during Jun - Jul 2024 with high open & click-through rates.",
+    "image": "/uploads/case-studies/cs-14.jpg",
+    "metrics": [
+      {
+        "label": "Store",
+        "value": "The Moss Way"
+      },
+      {
+        "label": "Email Revenue",
+        "value": "£15,000+"
+      },
+      {
+        "label": "Campaigns",
+        "value": "15+"
+      },
+      {
+        "label": "Period",
+        "value": "Jun - Jul 2024"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:09:10Z"
+  },
+  {
+    "id": 15,
+    "code": "15",
+    "storyLabel": "Success Story 15",
+    "title": "Case Study 15",
+    "badge": "£184K+ Total Revenue",
+    "storeName": "The Moss Way",
+    "period": "Feb 5 - Aug 3, 2024",
+    "summary": "The Moss Way achieved £184,647.48 total revenue with 39.38% attributed to lifecycle & email marketing (£72,717.94) from Feb 5 - Aug 3, 2024.",
+    "image": "/uploads/case-studies/cs-15.jpg",
+    "metrics": [
+      {
+        "label": "Total Revenue",
+        "value": "£184,647.48"
+      },
+      {
+        "label": "Email Revenue",
+        "value": "£72,717.94"
+      },
+      {
+        "label": "Attributed Share",
+        "value": "39.38%"
+      },
+      {
+        "label": "Period",
+        "value": "Feb - Aug 2024"
+      }
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:09:28Z"
+  }
+]

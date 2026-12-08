@@ -1,0 +1,472 @@
+[
+  {
+    "id": 1,
+    "name": "Hastamuerte",
+    "slug": "hastamuerte",
+    "description": "Urban streetwear fashion store",
+    "stats": [
+      {
+        "label": "Increase In Revenue",
+        "value": "65%"
+      },
+      {
+        "label": "Increase In Ad Revenue",
+        "value": "72%"
+      },
+      {
+        "label": "Increase In Unit Sales",
+        "value": "60%"
+      },
+      {
+        "label": "Increase In Orders",
+        "value": "57%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-1-1.jpg",
+      "/uploads/portfolios/pf-1-2.jpg",
+      "/uploads/portfolios/pf-1-3.jpg",
+      "/uploads/portfolios/pf-1-4.jpg",
+      "/uploads/portfolios/pf-1-5.jpg",
+      "/uploads/portfolios/pf-1-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:20:41Z"
+  },
+  {
+    "id": 2,
+    "name": "Sweetapolita",
+    "slug": "sweetapolita",
+    "description": "Self Expression & Special Items",
+    "stats": [
+      {
+        "label": "Increase In Revenue",
+        "value": "69%"
+      },
+      {
+        "label": "Increase In Ad Revenue",
+        "value": "69%"
+      },
+      {
+        "label": "Increase In Unit Sales",
+        "value": "69%"
+      },
+      {
+        "label": "Increase In Orders",
+        "value": "36%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-2-1.jpg",
+      "/uploads/portfolios/pf-2-2.jpg",
+      "/uploads/portfolios/pf-2-3.jpg",
+      "/uploads/portfolios/pf-2-4.jpg",
+      "/uploads/portfolios/pf-2-5.jpg",
+      "/uploads/portfolios/pf-2-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:21:31Z"
+  },
+  {
+    "id": 3,
+    "name": "British Supplements",
+    "slug": "british-supplements",
+    "description": "Premium UK manufactured health supplements",
+    "stats": [
+      {
+        "label": "Total Sales Generated",
+        "value": "7.8M"
+      },
+      {
+        "label": "Return On Investment",
+        "value": "8.5%"
+      },
+      {
+        "label": "Revenue Contribution",
+        "value": "75%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-3-1.jpg",
+      "/uploads/portfolios/pf-3-2.jpg",
+      "/uploads/portfolios/pf-3-3.jpg",
+      "/uploads/portfolios/pf-3-4.jpg",
+      "/uploads/portfolios/pf-3-5.jpg",
+      "/uploads/portfolios/pf-3-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:21:06Z"
+  },
+  {
+    "id": 4,
+    "name": "Rippl",
+    "slug": "rippl",
+    "description": "Protective motorcycle riding gear and accessories",
+    "stats": [
+      {
+        "label": "Conversion Rate",
+        "value": "72%"
+      },
+      {
+        "label": "AOV Increase",
+        "value": "47%"
+      },
+      {
+        "label": "Total Sales",
+        "value": "246M"
+      },
+      {
+        "label": "Products Sold",
+        "value": "24K+"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-4-1.jpg",
+      "/uploads/portfolios/pf-4-2.jpg",
+      "/uploads/portfolios/pf-4-3.jpg",
+      "/uploads/portfolios/pf-4-4.jpg",
+      "/uploads/portfolios/pf-4-5.jpg",
+      "/uploads/portfolios/pf-4-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:21:52Z"
+  },
+  {
+    "id": 5,
+    "name": "Kidodido",
+    "slug": "kidodido",
+    "description": "Montessori wooden toys and climbing furniture",
+    "stats": [
+      {
+        "label": "Reach",
+        "value": "42K"
+      },
+      {
+        "label": "Impressions",
+        "value": "161K"
+      },
+      {
+        "label": "Leads Generated",
+        "value": "367"
+      },
+      {
+        "label": "Cost Per Lead",
+        "value": "$11.82"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-5-1.jpg",
+      "/uploads/portfolios/pf-5-2.jpg",
+      "/uploads/portfolios/pf-5-3.jpg",
+      "/uploads/portfolios/pf-5-4.jpg",
+      "/uploads/portfolios/pf-5-5.jpg",
+      "/uploads/portfolios/pf-5-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:22:16Z"
+  },
+  {
+    "id": 6,
+    "name": "Notinregs",
+    "slug": "notinregs",
+    "description": "Military-themed apparel and novelty merchandise",
+    "stats": [
+      {
+        "label": "Increase In Revenue",
+        "value": "85%"
+      },
+      {
+        "label": "Increase In Ad Revenue",
+        "value": "70%"
+      },
+      {
+        "label": "Increase In Unit Sales",
+        "value": "85%"
+      },
+      {
+        "label": "Increase In Orders",
+        "value": "80%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-6-1.jpg",
+      "/uploads/portfolios/pf-6-2.jpg",
+      "/uploads/portfolios/pf-6-3.jpg",
+      "/uploads/portfolios/pf-6-4.jpg",
+      "/uploads/portfolios/pf-6-5.jpg",
+      "/uploads/portfolios/pf-6-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:22:38Z"
+  },
+  {
+    "id": 7,
+    "name": "American Trigger Pullers",
+    "slug": "american-trigger-pullers",
+    "description": "Veteran-owned military apparel and gear",
+    "stats": [
+      {
+        "label": "Revenue Growth",
+        "value": "55%"
+      },
+      {
+        "label": "ROAS",
+        "value": "4.2x"
+      },
+      {
+        "label": "New Customer Rate",
+        "value": "30%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-7-1.jpg",
+      "/uploads/portfolios/pf-7-2.jpg",
+      "/uploads/portfolios/pf-7-3.jpg",
+      "/uploads/portfolios/pf-7-4.jpg",
+      "/uploads/portfolios/pf-7-5.jpg",
+      "/uploads/portfolios/pf-7-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:23:12Z"
+  },
+  {
+    "id": 8,
+    "name": "Tango Foxtrot",
+    "slug": "tango-foxtrot",
+    "description": "Military-inspired apparel and patriotic merchandise",
+    "stats": [
+      {
+        "label": "Online Sales Growth",
+        "value": "92%"
+      },
+      {
+        "label": "Ad Spend Return",
+        "value": "6.5x"
+      },
+      {
+        "label": "Repeat Purchase",
+        "value": "45%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-8-1.jpg",
+      "/uploads/portfolios/pf-8-2.jpg",
+      "/uploads/portfolios/pf-8-3.jpg",
+      "/uploads/portfolios/pf-8-4.jpg",
+      "/uploads/portfolios/pf-8-5.jpg",
+      "/uploads/portfolios/pf-8-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:23:35Z"
+  },
+  {
+    "id": 9,
+    "name": "Kona Earth Coffee",
+    "slug": "kona-earth-coffee",
+    "description": "Premium 100% Kona coffee and Hawaiian gourmet products",
+    "stats": [
+      {
+        "label": "Traffic Increase",
+        "value": "120%"
+      },
+      {
+        "label": "ROAS",
+        "value": "5.8x"
+      },
+      {
+        "label": "Conversion Boost",
+        "value": "65%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-9-1.jpg",
+      "/uploads/portfolios/pf-9-2.jpg",
+      "/uploads/portfolios/pf-9-3.jpg",
+      "/uploads/portfolios/pf-9-4.jpg",
+      "/uploads/portfolios/pf-9-5.jpg",
+      "/uploads/portfolios/pf-9-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:23:54Z"
+  },
+  {
+    "id": 10,
+    "name": "Griqos",
+    "slug": "griqos",
+    "description": "Premium wellness and pain relief products",
+    "stats": [
+      {
+        "label": "Order Volume",
+        "value": "48%"
+      },
+      {
+        "label": "ROAS",
+        "value": "3.9x"
+      },
+      {
+        "label": "CPA Reduction",
+        "value": "25%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-10-1.jpg",
+      "/uploads/portfolios/pf-10-2.jpg",
+      "/uploads/portfolios/pf-10-3.jpg",
+      "/uploads/portfolios/pf-10-4.jpg",
+      "/uploads/portfolios/pf-10-5.jpg",
+      "/uploads/portfolios/pf-10-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-26T00:24:20Z"
+  },
+  {
+    "id": 11,
+    "name": "Panty Promise",
+    "slug": "panty-promise",
+    "description": "Organic cotton underwear and seamless panties",
+    "stats": [
+      {
+        "label": "Revenue Lift",
+        "value": "75%"
+      },
+      {
+        "label": "ROAS",
+        "value": "7.2x"
+      },
+      {
+        "label": "Brand Search",
+        "value": "50%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-11-1.jpg",
+      "/uploads/portfolios/pf-11-2.jpg",
+      "/uploads/portfolios/pf-11-3.jpg",
+      "/uploads/portfolios/pf-11-4.jpg",
+      "/uploads/portfolios/pf-11-5.jpg",
+      "/uploads/portfolios/pf-11-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:02:09Z"
+  },
+  {
+    "id": 12,
+    "name": "The Moss Way",
+    "slug": "the-moss-way",
+    "description": "Organic Irish Sea Moss and natural wellness products",
+    "stats": [
+      {
+        "label": "Sales Increase",
+        "value": "62%"
+      },
+      {
+        "label": "ROAS",
+        "value": "5.5x"
+      },
+      {
+        "label": "Engagement Rate",
+        "value": "40%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-12-1.jpg",
+      "/uploads/portfolios/pf-12-2.jpg",
+      "/uploads/portfolios/pf-12-3.jpg",
+      "/uploads/portfolios/pf-12-4.jpg",
+      "/uploads/portfolios/pf-12-5.jpg",
+      "/uploads/portfolios/pf-12-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:02:44Z"
+  },
+  {
+    "id": 13,
+    "name": "Nurse Yard",
+    "slug": "nurse-yard",
+    "description": "Compression socks for nurses and healthcare workers",
+    "stats": [
+      {
+        "label": "Digital Growth",
+        "value": "88%"
+      },
+      {
+        "label": "ROAS",
+        "value": "6.1x"
+      },
+      {
+        "label": "Customer LTV",
+        "value": "35%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-13-1.jpg",
+      "/uploads/portfolios/pf-13-2.jpg",
+      "/uploads/portfolios/pf-13-3.jpg",
+      "/uploads/portfolios/pf-13-4.jpg",
+      "/uploads/portfolios/pf-13-5.jpg",
+      "/uploads/portfolios/pf-13-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:03:19Z"
+  },
+  {
+    "id": 14,
+    "name": "Lash by Maya",
+    "slug": "lash-by-maya",
+    "description": "Natural lash and brow growth serums",
+    "stats": [
+      {
+        "label": "Revenue Boost",
+        "value": "52%"
+      },
+      {
+        "label": "ROAS",
+        "value": "4.5x"
+      },
+      {
+        "label": "AOV Growth",
+        "value": "28%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-14-1.jpg",
+      "/uploads/portfolios/pf-14-2.jpg",
+      "/uploads/portfolios/pf-14-3.jpg",
+      "/uploads/portfolios/pf-14-4.jpg",
+      "/uploads/portfolios/pf-14-5.jpg",
+      "/uploads/portfolios/pf-14-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:04:02Z"
+  },
+  {
+    "id": 15,
+    "name": "One Tap Wireless",
+    "slug": "one-tap-wireless",
+    "description": "3-in-1 wireless charging stations for Apple and Samsung devices",
+    "stats": [
+      {
+        "label": "Online Expansion",
+        "value": "70%"
+      },
+      {
+        "label": "ROAS",
+        "value": "5.2x"
+      },
+      {
+        "label": "Social Traffic",
+        "value": "42%"
+      }
+    ],
+    "images": [
+      "/uploads/portfolios/pf-15-1.jpg",
+      "/uploads/portfolios/pf-15-2.jpg",
+      "/uploads/portfolios/pf-15-3.jpg",
+      "/uploads/portfolios/pf-15-4.jpg",
+      "/uploads/portfolios/pf-15-5.jpg",
+      "/uploads/portfolios/pf-15-6.jpg"
+    ],
+    "createdAt": "2026-11-21T16:43:59Z",
+    "updatedAt": "2026-11-25T12:04:32Z"
+  }
+]
